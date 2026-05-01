@@ -1,0 +1,7 @@
+node_modules/
+.expo/
+*.gguf
+Qwen2.5-1.5B-Instruct.Q8_0.gguf
+/android
+/docs
+/coverage

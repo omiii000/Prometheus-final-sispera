@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "PrometheusFinale",
+    "slug": "PrometheusFinale",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.PrometheusFinale"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "3043d754-8b10-4f66-be15-f1dc86d7ddce"
+      }
+    },
+    "owner": "babyomi",
+    "plugins": [
+      "expo-secure-store"
+    ]
+  }
+}
